@@ -1,0 +1,21 @@
+(project filmstrip
+ (doc "Filmstrip library in wyo/libs/filmstrip.")
+ (status in-progress)
+ (convention ocaml-dune)
+ (no-inline)
+
+ (section readme
+  (doc "Public libs/filmstrip/README.md documenting the filmstrip OCaml library, API, and tests.")
+  (status planned)
+  (execution
+   (scope m1)
+   (kind code))
+  (verify
+   (test "libs/filmstrip/README.md exists, accurately documents the library modules, build (`dune build --root=libs/filmstrip`) and tests (`dune runtest --root=libs/filmstrip --force`), passes borge lint --rule=project-has-readme libs/filmstrip with 0 warnings, and dune runtest --root=libs/filmstrip --force passes."))
+  (details
+   (doc (|
+        Inspect the OCaml sources and tests in libs/filmstrip/ and write an
+        accurate, concise libs/filmstrip/README.md describing its modules,
+        usage, and test suite.
+       |))))
+)
