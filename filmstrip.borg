@@ -6,7 +6,7 @@
 
  (section readme
   (doc "Public libs/filmstrip/README.md documenting the filmstrip OCaml library, API, and tests.")
-  (status planned)
+  (status verified)
   (execution
    (scope m1)
    (kind code))
